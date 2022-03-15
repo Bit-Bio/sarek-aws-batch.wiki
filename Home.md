@@ -64,6 +64,8 @@ nextflow run Bit-Bio/sarek-aws-batch \
 * What is an s3 path? 
 * Where is the work directory?
 * How do I specify another reference? 
-
+* How do I store my AWS credentials using direnv? 
+* How do I set up Nextflow to have access to private repositories? 
+> Putting this here for now: https://www.nextflow.io/blog/2021/configure-git-repositories-with-nextflow.html
 
  
